@@ -163,7 +163,9 @@
         "redacción",
         "gemini"
       ],
-      "pinned": true
+      "pinned": true,
+      "clicks": 1,
+      "lastOpened": 1795963341434
     },
     {
       "id": "lnk-v9",
