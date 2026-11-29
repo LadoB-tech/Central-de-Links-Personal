@@ -156,7 +156,10 @@
         "claude",
         "datos"
       ],
-      "pinned": false
+      "pinned": false,
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://claude.ai/artifact/LHDuJoHZHKPCU2LQrXkjpw",
+      "imageFit": "cover",
+      "cardColor": "inherit"
     },
     {
       "id": "lnk-1795631074034",
