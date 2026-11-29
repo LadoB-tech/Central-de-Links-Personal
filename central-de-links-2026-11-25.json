@@ -67,18 +67,6 @@
   ],
   "links": [
     {
-      "id": "lnk-v2",
-      "sectionId": "sec-vive",
-      "title": "Web CABA",
-      "url": "https://vive.click/caba",
-      "description": "Edición Ciudad Autónoma de Buenos Aires",
-      "tags": [
-        "caba",
-        "noticias"
-      ],
-      "pinned": false
-    },
-    {
       "id": "lnk-v3",
       "sectionId": "sec-vive",
       "title": "Instagram CABA",
