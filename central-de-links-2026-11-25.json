@@ -522,7 +522,9 @@
       "imageFit": "cover",
       "cardColor": "inherit",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1795995502987
     },
     {
       "id": "lnk-1795979739394",
@@ -534,7 +536,9 @@
       "imageFit": "cover",
       "cardColor": "inherit",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1795995506587
     }
   ],
   "settings": {
