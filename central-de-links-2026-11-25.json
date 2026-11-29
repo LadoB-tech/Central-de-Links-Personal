@@ -525,7 +525,9 @@
       "imageFit": "cover",
       "cardColor": "violet",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1795912576525
     },
     {
       "id": "lnk-1795872162856",
