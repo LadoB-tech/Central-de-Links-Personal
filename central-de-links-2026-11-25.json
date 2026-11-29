@@ -63,6 +63,14 @@
       "coverSize": "md",
       "coverFit": "contain",
       "coverPos": "center"
+    },
+    {
+      "id": "sec-1795978892238",
+      "name": "clima",
+      "color": "lima",
+      "icon": "folder",
+      "coverImage": "",
+      "coverPos": "center"
     }
   ],
   "links": [
