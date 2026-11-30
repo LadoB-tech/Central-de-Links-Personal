@@ -539,6 +539,18 @@
       "pinned": false,
       "clicks": 2,
       "lastOpened": 1796039287797
+    },
+    {
+      "id": "lnk-1796072111988",
+      "sectionId": "sec-1795627901891",
+      "title": "Excel de participantes",
+      "url": "https://docs.google.com/spreadsheets/d/1ne1IqUzSwetOMHI5pQCAU46qgPw82wBjO6jtf2Dxlck/edit?usp=drive_link",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://docs.google.com/spreadsheets/d/1ne1IqUzSwetOMHI5pQCAU46qgPw82wBjO6jtf2Dxlck/edit?usp=drive_link",
+      "imageFit": "cover",
+      "cardColor": "lima",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
