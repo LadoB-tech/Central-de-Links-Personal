@@ -550,7 +550,9 @@
       "imageFit": "cover",
       "cardColor": "lima",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1796072116188
     }
   ],
   "settings": {
