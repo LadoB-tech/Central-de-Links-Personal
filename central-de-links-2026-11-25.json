@@ -586,7 +586,9 @@
       "imageFit": "cover",
       "cardColor": "rose",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1796143457488
     }
   ],
   "settings": {
