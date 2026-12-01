@@ -49,12 +49,6 @@
       "coverPos": "top"
     },
     {
-      "id": "sec-ies",
-      "name": "Profesorado (IES N.° 1)",
-      "color": "emerald",
-      "icon": "graduation-cap"
-    },
-    {
       "id": "sec-inti",
       "name": "INTI",
       "color": "indigo",
@@ -63,6 +57,12 @@
       "coverSize": "md",
       "coverFit": "contain",
       "coverPos": "center"
+    },
+    {
+      "id": "sec-ies",
+      "name": "Profesorado (IES N.° 1)",
+      "color": "emerald",
+      "icon": "graduation-cap"
     },
     {
       "id": "sec-1795825967154",
