@@ -575,6 +575,18 @@
       "pinned": false,
       "clicks": 1,
       "lastOpened": 1796134476640
+    },
+    {
+      "id": "lnk-1796142297947",
+      "sectionId": "sec-1796142271691",
+      "title": "ASTRAL VINCULO",
+      "url": "https://ladob-tech.github.io/astral-vinculo/",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://ladob-tech.github.io/astral-vinculo/",
+      "imageFit": "cover",
+      "cardColor": "rose",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
