@@ -553,6 +553,18 @@
       "pinned": false,
       "clicks": 3,
       "lastOpened": 1796090537768
+    },
+    {
+      "id": "lnk-1796134473049",
+      "sectionId": "sec-1795978892238",
+      "title": "Corre clima",
+      "url": "https://github.com/viveclickcaba-sketch/Clima-vive/edit/main/.github/workflows/actualizar.yml",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://github.com/viveclickcaba-sketch/Clima-vive/edit/main/.github/workflows/actualizar.yml",
+      "imageFit": "cover",
+      "cardColor": "inherit",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
