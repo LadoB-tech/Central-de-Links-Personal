@@ -589,6 +589,18 @@
       "pinned": false,
       "clicks": 11,
       "lastOpened": 1796234384315
+    },
+    {
+      "id": "lnk-1796252570565",
+      "sectionId": "sec-personal",
+      "title": "Ejercicios",
+      "url": "https://ladob-tech.github.io/App-de-ejercicios/",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://ladob-tech.github.io/App-de-ejercicios/",
+      "imageFit": "cover",
+      "cardColor": "red",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
