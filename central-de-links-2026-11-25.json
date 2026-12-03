@@ -374,7 +374,9 @@
       "fontFamily": "serif",
       "fontSize": "lg",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1796321535970
     },
     {
       "id": "lnk-1795730145233",
