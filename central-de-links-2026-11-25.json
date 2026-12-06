@@ -616,7 +616,9 @@
       "imageFit": "cover",
       "cardColor": "inherit",
       "tags": [],
-      "pinned": false
+      "pinned": false,
+      "clicks": 1,
+      "lastOpened": 1796576196921
     }
   ],
   "settings": {
