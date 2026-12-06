@@ -605,6 +605,18 @@
       "pinned": false,
       "clicks": 2,
       "lastOpened": 1796393227873
+    },
+    {
+      "id": "lnk-1796576194193",
+      "sectionId": "sec-vive",
+      "title": "Radar Vive gemini",
+      "url": "https://viveclickcaba-sketch.github.io/radar-vive-gemini/",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://viveclickcaba-sketch.github.io/radar-vive-gemini/",
+      "imageFit": "cover",
+      "cardColor": "inherit",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
