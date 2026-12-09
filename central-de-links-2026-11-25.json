@@ -619,6 +619,18 @@
       "pinned": false,
       "clicks": 9,
       "lastOpened": 1796826149489
+    },
+    {
+      "id": "lnk-1796832170752",
+      "sectionId": "sec-1796142271691",
+      "title": "edicion excel",
+      "url": "https://docs.google.com/spreadsheets/d/1iZyDC2qnnxnMVpjX8p0lqVzKu3pjfHJadd4jm3R6Cws/edit?gid=0#gid=0",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://docs.google.com/spreadsheets/d/1iZyDC2qnnxnMVpjX8p0lqVzKu3pjfHJadd4jm3R6Cws/edit?gid=0#gid=0",
+      "imageFit": "cover",
+      "cardColor": "inherit",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
