@@ -653,6 +653,18 @@
       "cardColor": "inherit",
       "tags": [],
       "pinned": false
+    },
+    {
+      "id": "lnk-1796926429408",
+      "sectionId": "sec-1796926361873",
+      "title": "Excel para agregar",
+      "url": "https://docs.google.com/spreadsheets/d/1T2F_KAyeBAhJphTPsjX8Xd46uPX1anwo6cT1Ofz9r_Q/edit",
+      "description": "",
+      "imageUrl": "https://image.thum.io/get/width/800/crop/450/https://docs.google.com/spreadsheets/d/1T2F_KAyeBAhJphTPsjX8Xd46uPX1anwo6cT1Ofz9r_Q/edit",
+      "imageFit": "cover",
+      "cardColor": "inherit",
+      "tags": [],
+      "pinned": false
     }
   ],
   "settings": {
